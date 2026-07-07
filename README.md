@@ -1,0 +1,2 @@
+# miniwads
+minigames for isminds

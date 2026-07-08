@@ -34,3 +34,43 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# vscode
+/.vscode
+
+# probejs
+/.probe
+jsconfig.json
+
+# minecraft
+/.mixin.out
+/.sable
+/config
+/coremods
+/crash-reports
+/data
+/defaultconfigs
+/downloads
+/essential
+/local
+/logs
+/mods
+/resourcepacks
+/saves
+/schematics
+/screenshots
+/server-resource-packs
+/shaderpacks
+/texturepacks
+command_history.txt
+fabricloader.log
+icon.png
+ops.json
+options.txt
+ponders_watched.json
+servers.dat
+servers.dat_old
+servers.essential.dat
+usercache.json
+usernamecache.json
+whitelist.json

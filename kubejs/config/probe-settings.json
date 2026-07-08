@@ -1,0 +1,15 @@
+{
+    "probejs.newGame": false,
+    "probejs.hintsForLLM": true,
+    "probejs.fullScanMods": [
+        "minecraft",
+        "kubejs",
+        "neoforge",
+        "create",
+        "aeronautics_bundled",
+        "aeronautics",
+        "simulated",
+        "offroad",
+        "createbigcannons"
+    ]
+}

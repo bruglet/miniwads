@@ -1,5 +1,4 @@
 // not required by kubejs, used to import helper typings for IDE autocomplete, tbh idk when I even added this???
-const { ingredient } = require("@package/dev/latvian/mods/kubejs");
 
 ServerEvents.recipes(event => {
   event.shapeless('kubejs:mammothwool', [

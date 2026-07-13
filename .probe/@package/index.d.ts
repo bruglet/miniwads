@@ -1,0 +1,17 @@
+export * as net from "@package/net";
+export * as dev from "@package/dev";
+export * as com from "@package/com";
+export * as java from "@package/java";
+export * as it from "@package/it";
+export * as foundry from "@package/foundry";
+export * as org from "@package/org";
+export * as javax from "@package/javax";
+export * as snownee from "@package/snownee";
+export * as cpw from "@package/cpw";
+export * as pie from "@package/pie";
+export * as io from "@package/io";
+export * as gg from "@package/gg";
+export * as rbasamoyai from "@package/rbasamoyai";
+export * as jdk from "@package/jdk";
+export * as joptsimple from "@package/joptsimple";
+export * as moe from "@package/moe";

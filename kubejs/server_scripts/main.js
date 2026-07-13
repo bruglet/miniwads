@@ -1,6 +1,8 @@
 // Visit the wiki for more info - https://kubejs.com/
 console.info('Hello, World! (Loaded server example script)')
 
-kubejs.playerEvents.loggedIn(event => {
-    event.player.tell('Hello, ' + event.player.name + ', welcome to the server!');
+PlayerEvents.tick(event => {
+    if (event.player.getMainHandItem().id === 'minecraft:iron_sword' || event.player.getOffHandItem().id === 'minecraft:iron_sword') {
+        event.player.tell(event.player.getMainHandItem().getHoverName().getString())
+    }
 });

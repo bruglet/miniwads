@@ -1,0 +1,23 @@
+import { $NumberProvider_, $NumberProvider } from "@package/net/minecraft/world/level/storage/loot/providers/number";
+import { $ItemStack_, $ItemStack } from "@package/net/minecraft/world/item";
+import { $Record } from "@package/java/lang";
+
+declare module "@package/dev/latvian/mods/kubejs/block/drop" {
+    export class $BlockDrops extends $Record {
+        rolls(): $NumberProvider;
+        static createDefault(item: $ItemStack_): $BlockDrops;
+        items(): $ItemStack[];
+        static EMPTY: $BlockDrops;
+        constructor(items: $ItemStack_[], rolls: $NumberProvider_);
+    }
+    export class $BlockDropSupplier {
+        static NO_DROPS: $BlockDropSupplier;
+    }
+    export interface $BlockDropSupplier {
+        get(): $BlockDrops;
+    }
+    /**
+     * Values that may be interpreted as {@link $BlockDropSupplier}.
+     */
+    export type $BlockDropSupplier_ = (() => $BlockDrops_);
+}

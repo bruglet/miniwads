@@ -1,0 +1,43 @@
+// Visit the wiki for more info - https://kubejs.com/
+console.info('Hello, World! (Loaded server example script)')
+
+var globalTimer = 0
+var gorgeState = false
+var gorgeTime = 0
+var lipids2 = 0
+
+PlayerEvents.tick(event => {
+    if (event.player.getMainHandItem().id === 'minecraft:iron_sword' || event.player.getOffHandItem().id === 'minecraft:iron_sword') {
+        event.player.tell(event.player.getMainHandItem().getHoverName().getString())
+    }
+});
+
+const lipids = {count: 0}
+if (lipids.count > 100) {
+  console.log('you are fat.')
+  console.log('is blud a wad???')
+}
+else if (lipids.count > 800) {
+  console.log('ok blud might be a freest...')
+}
+
+PlayerEvents.tick(event => {
+    globalTimer += 1
+    if (event.player.isUsingItem() === true) {
+        if (stack.getFoodProperties(event.player) != null) {
+            gorgeState = true
+        }
+        else {
+            gorgeState = false
+        }
+    }
+    else {
+            gorgeState = false
+        }
+    if (gorgeState === true) {
+        gorgeTime = globalTimer    
+    }
+    if (gorgeTime <= globalTimer+10) {
+        lipids.count += 1
+    }
+})

@@ -6,3 +6,4 @@ if (playerItem.mainHandItem) {
     event.playerEvents.tell('i am him')
   })
 };
+

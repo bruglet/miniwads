@@ -41,7 +41,7 @@ next-env.d.ts
 # probejs
 #/.probe
 #jsconfig.json
-#web_server.json
+web_server.json
 
 # minecraft
 /.mixin.out
